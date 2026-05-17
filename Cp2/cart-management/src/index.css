@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 100% 97%;
+    --foreground: 215 28% 17%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 28% 17%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 17%;
+    --primary: 18 75% 45%;
+    --primary-foreground: 36 100% 98%;
+    --secondary: 36 59% 90%;
+    --secondary-foreground: 215 28% 17%;
+    --muted: 40 30% 93%;
+    --muted-foreground: 215 16% 40%;
+    --accent: 36 80% 92%;
+    --accent-foreground: 18 75% 30%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 28% 84%;
+    --input: 30 28% 84%;
+    --ring: 18 75% 45%;
+    --radius: 1.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-background font-sans text-foreground antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(251, 191, 36, 0.22), transparent 26%),
+      radial-gradient(circle at top right, rgba(251, 146, 60, 0.2), transparent 22%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.7), rgba(255, 247, 237, 0.96));
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-balance;
+  }
+
+  p {
+    @apply text-pretty;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
